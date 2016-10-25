@@ -18,7 +18,7 @@ The change is immediate, and that key will be used for that action unless it is 
 
 Pressing submit will write the current binding to the keybinding file specified when you started the program
 <br/>Pressing back will return you to the game
-<script>
+<script type="text/javascript">
 carousel = (function(){
   var box = document.querySelector('.carouselbox');
   var next = box.querySelector('.next');
