@@ -18,50 +18,18 @@ The change is immediate, and that key will be used for that action unless it is 
 
 Pressing submit will write the current binding to the keybinding file specified when you started the program
 <br/>Pressing back will return you to the game
-<script type="text/javascript">
-carousel = (function(){
-  var box = document.querySelector('.carouselbox');
-  var next = box.querySelector('.next');
-  var prev = box.querySelector('.prev');
-  var items = box.querySelectorAll('.content li');
-  var counter = 0;
-  var amount = items.length;
-  var current = items[0];
-  box.classList.add('active');
-  function navigate(direction) {
-    current.classList.remove('current');
-    counter = counter + direction;
-    if (direction === -1 && 
-        counter < 0) { 
-      counter = amount - 1; 
-    }
-    if (direction === 1 && 
-        !items[counter]) { 
-      counter = 0;
-    }
-    current = items[counter];
-    current.classList.add('current');
-  }
-  next.addEventListener('click', function(ev) {
-    navigate(1);
-  });
-  prev.addEventListener('click', function(ev) {
-    navigate(-1);
-  });
-  navigate(0);
-})();
-</script>
+
 <div class="carouselbox">
   <div class="buttons">
     <button class="prev">
       ◀ <span class="offscreen">Previous</span>
     </button>
-    <button class="next">
+    <button class="next" onclick="document.getElementById('1').hidden=true;">
       <span class="offscreen">Next</span> ▶ 
     </button>
   </div>
   <ol class="content">
-    <li>1</li>
+    <li id="1">1</li>
     <li>2</li>
     <li>3</li>
     <li>4</li>
