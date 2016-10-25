@@ -15,3 +15,5 @@ The system wont let you map two actions to the same key
 In this example, left has been mapped to the left arrow key<br/>
 The change is immediate, and that key will be used for that action unless it is remapped
 ![bindings4](https://github.com/AustinAnderson/ASCII_WORDS/blob/master/WikiStuff/KeyBindings/bindings5.png) 
+
+Pressing submit will write the current binding to the keybinding file specified when you started the program
