@@ -1,9 +1,17 @@
 # Key Bindings
-pressing the bindings key (default is b) allows you to remap keys
+Pressing the bindings key (default is b) allows you to remap keys
 ![bindings1](https://github.com/AustinAnderson/ASCII_WORDS/blob/master/WikiStuff/KeyBindings/bindings1.png)  
 
-navigate to the key you want to change with the current mappings for direction keys
-![bindings1](https://github.com/AustinAnderson/ASCII_WORDS/blob/master/WikiStuff/KeyBindings/bindings2.png)
+Navigate to the key you want to change with the current mappings for direction keys
+![bindings2](https://github.com/AustinAnderson/ASCII_WORDS/blob/master/WikiStuff/KeyBindings/bindings2.png)
 
-press the current confirm key to start mapping the highlighted key
-![bindings1](https://github.com/AustinAnderson/ASCII_WORDS/blob/master/WikiStuff/KeyBindings/bindings3.png) 
+Press the current confirm key to start mapping the highlighted key
+the prompt at the top will change to confirm you are changing the key you want
+![bindings3](https://github.com/AustinAnderson/ASCII_WORDS/blob/master/WikiStuff/KeyBindings/bindings3.png) 
+
+The system wont let you map two actions to the same key
+![bindingsError](https://github.com/AustinAnderson/ASCII_WORDS/blob/master/WikiStuff/KeyBindings/bindings4.png) 
+
+In this example, left has been mapped to the left arrow key.
+The change is immediate, and that is the key used to move left from then on
+![bindings4](https://github.com/AustinAnderson/ASCII_WORDS/blob/master/WikiStuff/KeyBindings/bindings5.png) 
