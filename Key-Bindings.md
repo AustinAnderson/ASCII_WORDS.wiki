@@ -17,3 +17,4 @@ The change is immediate, and that key will be used for that action unless it is 
 ![bindings4](https://github.com/AustinAnderson/ASCII_WORDS/blob/master/WikiStuff/KeyBindings/bindings5.png) 
 
 Pressing submit will write the current binding to the keybinding file specified when you started the program
+<br/>Pressing back will return you to the game
