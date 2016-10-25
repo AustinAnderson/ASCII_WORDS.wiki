@@ -18,20 +18,3 @@ The change is immediate, and that key will be used for that action unless it is 
 
 Pressing submit will write the current binding to the keybinding file specified when you started the program
 <br/>Pressing back will return you to the game
-
-<div class="carouselbox">
-  <div class="buttons">
-    <button class="prev">
-      ◀ <span class="offscreen">Previous</span>
-    </button>
-    <button class="next" onclick="document.getElementById('1').hidden=true;">
-      <span class="offscreen">Next</span> ▶ 
-    </button>
-  </div>
-  <ol class="content">
-    <li id="1">1</li>
-    <li>2</li>
-    <li>3</li>
-    <li>4</li>
-  </ol>
-</div>
