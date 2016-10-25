@@ -1,6 +1,6 @@
 blank tiles show up rarely, but can be a great benefit
 
-To use them, place the tile [like normal](link here)
+To use them, place the tile [like normal](How To Play)
 ![blankTile1](https://github.com/AustinAnderson/ASCII_WORDS/blob/master/WikiStuff/BlankTile/blankTile1.png)
 
 ![blankTile1](https://github.com/AustinAnderson/ASCII_WORDS/blob/master/WikiStuff/BlankTile/blankTile2.png)
