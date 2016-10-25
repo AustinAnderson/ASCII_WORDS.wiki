@@ -7,5 +7,5 @@ as of the current version, the game supports
 * blank tiles
 * real time tile placement checking
 * multiplayer through save file passing
-* rebind-able keys with a separate save file
+* [rebind-able keys with a separate save file](https://github.com/AustinAnderson/ASCII_WORDS/wiki/Key-Bindings)
 * a save file viewing utility
