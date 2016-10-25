@@ -1,0 +1,1 @@
+When you first start the program, 
